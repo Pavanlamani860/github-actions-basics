@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: "welcome"
-        run: echo "Welcome to the code with pavan"
+       run: echo "Welcome to the code with pavan"
 
   bye-job:
     runs-on: ubuntu-latest
