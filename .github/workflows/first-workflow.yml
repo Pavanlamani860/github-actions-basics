@@ -1,5 +1,3 @@
-# This is a basic workflow to help you get started with Actions
-
 name: first workflow
 
 # Controls when the workflow will run
@@ -9,7 +7,7 @@ on:
 
 # A workflow run is made up of one or more jobs that can run sequentially or in parallel
 jobs:
-  # This workflow contains a single job called "build"
+  # This workflow contains a single job called "first-job"
   first-job:
     # The type of runner that the job will run on
     runs-on: ubuntu-latest
@@ -20,7 +18,6 @@ jobs:
       - name: Run a one-line script
         run: echo "This is first workflow in github actions!"
 
-      # Runs a set of commands using the runners shell
       - name: Run a multi-line script
         run: |
           echo Add other actions to build,
